@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#242725">
+
+    <title>Find Us | One Point Plumbing & Maintenance</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #242725;
+            color: #eae7df;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .top-bar {
+            height: 64px;
+            padding: 0 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #1b1e1c;
+        }
+
+        .brand {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .back-link {
+            color: #eae7df;
+            text-decoration: none;
+            font-size: 13px;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #b36e45;
+        }
+
+        .map-container {
+            width: 100%;
+            height: calc(100vh - 64px);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .top-bar {
+                padding: 0 5%;
+                height: 58px;
+            }
+
+            .map-container {
+                height: calc(100vh - 58px);
+            }
+
+            .brand {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="brand">ONE POINT PLUMBING</div>
+
+        <a href="index.html" class="back-link">
+            ← Back to website
+        </a>
+    </header>
+
+    <main class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=-25.6643047,28.1780815&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+    </main>
+
+</body>
+</html>
